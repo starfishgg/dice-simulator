@@ -1,0 +1,17 @@
+# Node modules (dependencies installed locally)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debuf.log*
+yarn-error.log*
+
+# Environment variables (not used, but just in case)
+.env
+
+# macOS system files (not used, but just in case)
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
