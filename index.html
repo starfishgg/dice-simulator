@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Mass Dice Simulator</title>
+<style>
+    body { font-family: sans-serif; padding: 20px; }
+    input { width: 60px; margin-right: 10px; }
+    button { padding: 5px 10px; }
+    pre { background: #f5f5f5; padding: 10px; border-radius: 5px; }
+</style>
+</head>
+<body>
+
+<h1>Mass Dice Rolling Simulator</h1>
+
+<label>Rolls:</label>
+<input id="rolls" type="number" value="10" min="1">
+
+<label>Sides:</label>
+<input id="sides" type="number" value="6" min="2">
+
+<button onClick="runSimulation(parseInt(rolls.value,10), parseInt(sides.value,10))">Run</button>
+
+<pre id="output"></pre>
+
+<script src="rng.js"></script>
+
+</body>
+</html>
